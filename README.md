@@ -10,7 +10,7 @@
 - <a href="#Key-Findings">Key Findings</a>
 - <a href="#data-model">Star Scheme</a>
 - <a href="#analysis">Analysis</a>
-- <a href="#final-recommendations">Recommendations</a>
+- <a href="#recommendations">Recommendations</a>
 - <a href="#author--contact">Author & Contact</a>
 
 ---
@@ -121,7 +121,7 @@ being the premium category has 0.0% OTD rate.
 ![Trends](Notebooks/Figures/07_timely_delivery_trend.png)
 
 ---
-<h2><a class="anchor" id="strategic-recommendations"></a>Recommendations</h2>
+<h2><a class="anchor" id="recommendations"></a>Recommendations</h2>
 
 1. First Class Shipping holds significant impact on delivery performance with 0% OTD rate ( 100% 
 delay rate). Second Class ranks 2nd worst with only ~20% OTD rate (nearly 80% delay rate). These 

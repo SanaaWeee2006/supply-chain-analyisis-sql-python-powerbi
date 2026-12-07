@@ -36,11 +36,12 @@ customer experience, and protect profitability.
 <h2><a class="anchor" id="dataset"></a>Dataset</h2>
 dataset link - https://www.kaggle.com/datasets/saicharankomati/dataco-supply-chain-dataset 
 
-Total Rows –  1,80,519 
 
-Total Columns – 53 
+| | Rows | Columns |
+|---|---|---|
+| Before Cleaning | 1,80,519 | 53 |
+| After Cleaning | 1,72,765 | 25 |
 
-Total Order IDs – 1,72,765 
 
 Date Range – January, 2015 – January, 2018. (2018 is an incomplete year) 
 
@@ -83,7 +84,7 @@ case.
 | Complete Order % | 34.43 % |
 | Total Revenue | $35.21M |
 | Profit | $7.51M |
-| Profit at Risk | $2.15M |
+| Profit on late orders | $2.15M |
 
 ---
 <h2><a class="anchor" id="data-model">Star Schema</h2>

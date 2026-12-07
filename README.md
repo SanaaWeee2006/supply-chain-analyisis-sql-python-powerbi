@@ -119,19 +119,25 @@ being the premium category has 0.0% OTD rate.
    - August(58%), September(57.8%) and December(57.7%) recorded highest delay rate. This can be due to holiday surges.
    - Day-of-week variance is minimal, therefore it is not a meaningful lever for operational intervention.
 
-![Trends](
+![Trends](Notebooks/Figures/07_timely_delivery_trend.png)
 
 ---
-<h2><a class="anchor" id="strategic-recommendations"></a>Strategic Recommendations</h2>
+<h2><a class="anchor" id="strategic-recommendations"></a>Recommendations</h2>
 
-- Immediately Audit First Class & Second-Class Shipping Capacity
-- Deploy the Predictive Alert System
-- Resolve Payment Processing Bottlenecks
-- Develop Seasonal Surge Capacity Plans
-- Default to Standard Class for Eligible Orders
-- Investigate High-Delay Departments in Africa
-
-- This analysis has surfaced a clear and urgent picture: a global e-commerce operation where the majority of orders (54.71%) fail to meet their promised delivery windows, costing $2.1M in at-risk profit and undermining customer trust at scale.
+1. First Class Shipping holds significant impact on delivery performance with 0% OTD rate ( 100% 
+delay rate). Second Class ranks 2nd worst with only ~20% OTD rate (nearly 80% delay rate). These 
+modes operate in complete contradiction to their brand promise. First Class shipping requires 
+immediate auditing or a repricing strategy. 
+2. Orders in PAYMENT REVIEW status, PENDING PAYMENT status, and PENDING status have 
+contributed to delays. The team needs to investigate the need for any automation or technical solutions. 
+Introduce automated escalation for stalled payment reviews exceeding 2 hours.  
+3. August, September and December are peak delay months. Build pre-season capacity plans including 
+temporary logistics partnerships, inventory pre-positioning, and adjusted delivery promise windows. 
+4. Standard Class achieves a 39.8% delay rate. Re-evaluate shipping mode assignment logic to default 
+eligible orders to Standard Class, particularly in regions and departments with poor premium mode 
+performance. 
+5. Golf (62%) in Central Africa show significantly elevated delay rates. Conduct a warehouse-level 
+audit of stock availability, pick-and-pack times, and carrier assignment for these product categories.
 
 ---
 <h2><a class="anchor" id="author--contact"></a>Author & Contact</h2>

@@ -3,11 +3,10 @@
 ---
 
 ## Table of Contents
-- <a href="#overview">Overview</a>
 - <a href="#business-problem">Business Problem</a>
 - <a href="#dataset">Dataset</a>
-- <a href="#tools--technologies">Tools & Technologies</a>
 - <a href="#data-cleaning-preparation">Data Cleaning & Preparation</a>
+- <a href="#kpi">Key Performance Indicators</a>
 - <a href="#analysis">Analysis</a>
 - <a href="#final-recommendations">Final Recommendations</a>
 - <a href="#author--contact">Author & Contact</a>
@@ -23,26 +22,48 @@ The company operates a global e-commerce platform selling products across catego
 
 ---
 <h2><a class="anchor" id="dataset"></a>Dataset</h2>
-dataset link - https://www.kaggle.com/datasets/saicharankomati/dataco-supply-chain-dataset
+dataset link - https://www.kaggle.com/datasets/saicharankomati/dataco-supply-chain-dataset 
 
----
-<h2><a class="anchor" id="tools--technologies"></a>Tools & Technologies</h2>
+Total Rows –  1,80,519 
 
-- Python (numpy, Pandas, Matplotlib, Seaborn)
-- Data Cleaning
-- Data Preparation
-- Data Transformation
-- Data Visualization
+Total Columns – 53 
+
+Total Order IDs – 1,72,765 
+
+Date Range – January, 2015 – January, 2018. (2018 is an incomplete year) 
+
 ---
 
 <h2><a class="anchor" id="data-cleaning-preparation"></a>Data Cleaning & Preparation</h2>
 
-- Removed columns which are empty, identical, or have only one value 
-- Filtered Cancelled orders from Delivery Status as they are no relevant for delivery time analysis
-- Hnadled missing values.
-- Added order processing time columns for identifying delayed orders.
+- Removed columns which were not required or were redundant. 25 out of 53 columns were 
+selected.
+- SQL Server does not accept column names with spaces between them, changed them into snake 
+case.
+- Removed orders that were cancelled.
+- Fixed date columns into date-time format, fixed numeric columns.
+- Flagged 2015, 2016, 2017 as full year; 2018 is an incomplete year. 
 
 ---
+
+<h2><a class="anchor" id="kpi"></a>Key Performance Indicators</h2>
+
+| Flags | KPI | Definition |
+|---|---------|----------------|
+| is_on_time | OTD – On Time Delivery | 1 – delivered on time <br> 0 – late delivery |
+| is_complete | Order Complete Flag  | 1 – order completed, not cancelled or pending <br> 0 – order not completed yet / cancelled  |
+| is_qty_fulfilled | Quantity fulfilled flag | 1 – when qty shipped is equal to qty ordered  |
+| is_otif | On Time In Full | 1 – on_time & qty_fulfilled, <br> 0 – both conditions not satisfied |
+| is_sla_breach | SLA Breach flag  | 1 – took longer time to ship than scheduled, <br> 0 – delivered on time or in advance  |
+| days_variance | Difference between actual shipped date and scheduled date | positive values - if late delivery, <br> negative values - if advance delivery, <br> 0 - if delivered on scheduled date   |
+| is_perfect_order | rows with on-time delivery, complete order, no SLA breach, not cancelled  | 1 - perfect <br> 0 - not perfect  |
+| Is_Delayed  |  order delayed |  1 - when `days_variance` > 0 <br> 0 - when  `days_variance` = 0  |
+
+
+
+
+
+      
 <h2><a class="anchor" id="analysis">Analysis</h2> 
   
 - Late Delivery Rate at 54.71% - More than half of all orders arrive late. This is not an edge-case problem- it is the default experience for the majority of customers.

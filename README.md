@@ -74,14 +74,46 @@ case.
 | Profit at Risk | $2.15M |
 
 ---
+<h2><a class="anchor" id="data-model">Star Schema</h2>
+  
+```
+                      dim_date
+                         │
+dim_customer ──── fact_orders  ──── dim_shipping
+                   ______│__________
+                  |      |           |
+             dim_region  |      dim_product
+                         │
+                     dim_geography
+```
 
+
+---
 <h2><a class="anchor" id="analysis">Analysis</h2> 
   
 - OTD Rate at 42.71% - More than half of all orders arrive late. This is not an edge-case problem, it is the default experience for the majority of customers. 
 - $2.1M Profit at Risk - Orders that experienced delays collectively generated $2.1M in profit that is under constant pressure from further operational deterioration. 
 - More than 50% orders have breached SLA, this suggests that this is not a seasonal problem.  
-- Canada leads in OTD rate (48.40%), where Central Africa has least OTD rate (39.85%). Overall OTD rate is still lower for smooth operations and functioning, all the states need to work on lifting their OTD rate.  
+- Canada leads in OTD rate (48.40%), where Central Africa has least OTD rate (39.85%). Overall OTD rate is still lower for smooth operations and functioning, all the states need to work on lifting their OTD rate.
+- Shipping Mode: Standard Class has highest OTD rate (60.23%) whereas First class despite 
+being the premium category has 0.0% OTD rate.
 
+### Bottleneck Detection:
+  - Bottleneck detection was performed across order regions, customer segment, shipping mode, order status, payment type, department name. <br>
+  - Shipping Mode is the primary cause of delayed deliveries, 100% of First Class shippings are facing dalay. This is the most impactful single variable to fix. <br>
+  - Central Africa leads with 60% delay delivery rate, but all regions delay rate clustre between 50-60%. This rules out regional logistics failureand confirms company-wide failure.<br>
+  - All 3 customer segments face similary delivery delay, Pet Shop department has 61.4% delay rate, but all departments need aurdits as they have marginal difference in delay rate.
+
+### Root Cause Analysis:
+  - Central Africa has highest delay rate. Root cause analysis finds out top 10 drivers for late delivery.
+     - 1. First Class shipping: 100% delay rate recorded.
+       2. Second Class Shipping: 82.8% delay rate.
+       3. Order Status - `PAYMENT_REVIEW`, `PENDING`, `PENDING_PAYMENT` records 80.0%, 69.1%, 62.6% delay rate. There is need to investigate for any automation or technical efficicency imporvement scopes.
+       4. Payment Type - `TRANSFER`, `PAYMENT` records 65.0% and 63.6% delay rate.
+       5. custmer segment - Consumer (62.6%)
+       6. department name - Golf (62%)
+
+  ![Root Cause Analysis](     
 ---
 <h2><a class="anchor" id="strategic-recommendations"></a>Strategic Recommendations</h2>
 

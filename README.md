@@ -113,7 +113,14 @@ being the premium category has 0.0% OTD rate.
        5. custmer segment - Consumer (62.6%)
        6. department name - Golf (62%)
 
-  ![Root Cause Analysis](     
+![Root Cause Analysis](Notebooks/Figures/06_late_delivery_driver.png)     
+
+### Time-Based Analysis:
+   - August(58%), September(57.8%) and December(57.7%) recorded highest delay rate. This can be due to holiday surges.
+   - Day-of-week variance is minimal, therefore it is not a meaningful lever for operational intervention.
+
+![Trends](
+
 ---
 <h2><a class="anchor" id="strategic-recommendations"></a>Strategic Recommendations</h2>
 

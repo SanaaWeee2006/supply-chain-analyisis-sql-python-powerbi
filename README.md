@@ -7,8 +7,10 @@
 - <a href="#dataset">Dataset</a>
 - <a href="#data-cleaning-preparation">Data Cleaning & Preparation</a>
 - <a href="#kpi">Key Performance Indicators</a>
+- <a href="#Key-Findings">Key Findings</a>
+- <a href="#data-model">Star Scheme</a>
 - <a href="#analysis">Analysis</a>
-- <a href="#final-recommendations">Final Recommendations</a>
+- <a href="#final-recommendations">Recommendations</a>
 - <a href="#author--contact">Author & Contact</a>
 
 ---

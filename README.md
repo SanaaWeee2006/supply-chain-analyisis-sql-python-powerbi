@@ -59,23 +59,28 @@ case.
 | is_perfect_order | rows with on-time delivery, complete order, no SLA breach, not cancelled  | 1 - perfect <br> 0 - not perfect  |
 | Is_Delayed  |  order delayed |  1 - when `days_variance` > 0 <br> 0 - when  `days_variance` = 0  |
 
+<h2><a class="anchor" id="Key-Findings">Key Findings</h2>
 
+| KPIs | Values |
+|---|---|
+| Total Orders | 62,897 |
+| Late Orders | 36,048 |
+| OTD % | 42.71% |
+| SLA Breach Rate % | 57.29 %  |
+| Perfect Order % | 14.64 % |
+| Complete Order % | 34.43 % |
+| Total Revenue | $35.21M |
+| Profit | $7.51M |
+| Profit at Risk | $2.15M |
 
+---
 
-
-      
 <h2><a class="anchor" id="analysis">Analysis</h2> 
   
-- Late Delivery Rate at 54.71% - More than half of all orders arrive late. This is not an edge-case problem- it is the default experience for the majority of customers.
-- $2.1M Profit at Risk - Orders that experienced delays collectively generated $2.1M in profit that is under constant pressure from further operational deterioration.
-- 90th Percentile Delay = 3 Days - Even the most extreme cases are contained within 3 days of lateness, suggesting the problem is systemic and process-driven rather than catastrophic.
-- Order-level profitability was classified into three tiers based on Order Profit Per Order. While 80.7% of orders are profitable, the 18.7% loss-making share represents a meaningful drag that is disproportionately concentrated among delayed shipments.
-- The delay distribution shows that 31.0% of all orders arrive exactly 1 day late the single largest cohort. Combined, orders delayed by 1-4 days account for 54.7% of all order volume, directly mapping to the overall.
-- First Class Shipping Mode causes 100% delay rate. Second Class causes 79.8%. Standard Class causes 39.8%. Same Day: 0%. The mode assignment logic is the most impactful single variable to fix.
-- Central Africa leads at 58.7% but all regions cluster between 55-59%. This rules out a localized logistics failure and confirms a company-wide systemic issue.
-- No segment receives preferential service. All customers - Consumer, Corporate, Home Office experience the same broken delivery promise.
-- Health & Beauty (56.9%) and Pet Shop (56.6%) Lead by Department - These departments marginally outpace others in delay rate, warranting an inventory and carrier audit for these product categories.
-- August and September are the highest months at 55.4%, with December close behind. These reflect mid-year promotions and Q4 holiday surge overwhelming fulfilment capacity. July represents a notable low-point (~53.75%), confirming seasonal variation is plannable.
+- OTD Rate at 42.71% - More than half of all orders arrive late. This is not an edge-case problem, it is the default experience for the majority of customers. 
+- $2.1M Profit at Risk - Orders that experienced delays collectively generated $2.1M in profit that is under constant pressure from further operational deterioration. 
+- More than 50% orders have breached SLA, this suggests that this is not a seasonal problem.  
+- Canada leads in OTD rate (48.40%), where Central Africa has least OTD rate (39.85%). Overall OTD rate is still lower for smooth operations and functioning, all the states need to work on lifting their OTD rate.  
 
 ---
 <h2><a class="anchor" id="strategic-recommendations"></a>Strategic Recommendations</h2>

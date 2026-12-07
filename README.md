@@ -17,7 +17,20 @@
 
 <h2><a class="anchor" id="business-problem"></a>Business Problem</h2>
 
-The company operates a global e-commerce platform selling products across categories including sporting goods, fitness equipment, outdoor gear, footwear, and apparel across multiple international regions. Actual shipping times frequently deviate from scheduled delivery windows, creating eroded customer trust, reduced order profitability, and an inability to make reliable commitments to buyers at point of purchase.
+The company runs a global e-commerce platform selling products across categories such as sporting 
+goods, fitness equipment, outdoor gear, footwear, and apparel. It serves customers across multiple 
+countries and regions. \
+However, actual delivery times often differ from the promised delivery dates. Frequent delays are 
+affecting customer satisfaction, increasing costs, and making it difficult for the company to provide accurate delivery estimates at the time of purchase. <br><br>
+**Key Objectives**
+- **Review delivery performance:** Understand how well orders are being delivered across 
+different regions, product categories, and shipping methods. 
+- **Measure financial impact:** Analyse how delivery delays affect order profitability and 
+increase overall costs. 
+- **Identify key issues:** Find out where delays are happening and what operational factors are 
+causing them. 
+- **Recommend improvements:** Suggest practical ways to reduce delivery delays, improve 
+customer experience, and protect profitability. 
 
 ---
 <h2><a class="anchor" id="dataset"></a>Dataset</h2>
